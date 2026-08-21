@@ -3,3 +3,5 @@ echo "first intial commit"
 echo "I am learning DevOps for 2nd phase"
 Payment feature from master branch
 Payment feature from payment branch
+
+GitHub remote change
